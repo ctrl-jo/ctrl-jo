@@ -35,7 +35,7 @@ AI-Driven Development is at the core of how I build. I create modern web applica
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Google AI](https://img.shields.io/badge/Google_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-### Databases
+### Databases & Backend Services
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
