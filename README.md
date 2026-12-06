@@ -124,6 +124,16 @@ OLD TECH STACK (commented out for reference)
 | FlowPOS | Full Stack Apps | POS system for small businesses. Built with React, Node.js, PostgreSQL, Claude.ai, Google Gemini, and Google Antigravity. | React, Node.js, PostgreSQL, AI Stack | Private Repository (In Active Development) |
 -->
 
+<details>
+<summary>Architecture & Project Highlights</summary>
+
+- **Cloud Resume Challenge — Azure:** Full-stack cloud resume deployed on `Azure Static Web Apps` with `Azure CDN`, serverless backend via `Azure Functions`, data storage in `Cosmos DB`, and automated CI/CD through `GitHub Actions`.
+- **AyudaTrack:** Proposed digital subsidy module for the eGovPH Mobile App (eGovPH Hackathon 2026) covering 4Ps, Social Pension, AICS, and fuel subsidy workflows using `React`, `TypeScript`, `Vite`, `Express`, and `Firestore`.
+- **Upskill In Public:** Beginner-friendly CS/IT learning kit with structured study paths, roadmaps, and reusable progress-tracking templates across web, mobile, and cloud engineering.
+- **YouTube Clone:** Pure `HTML5` and `CSS3` responsive UI implementation covering desktop, tablet, and mobile breakpoints without JavaScript frameworks or backend dependencies.
+
+</details>
+
 ---
 
 <div align="center">
