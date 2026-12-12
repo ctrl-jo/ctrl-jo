@@ -7,7 +7,7 @@ AI-driven full-stack developer building web apps, cloud systems and agents.
 focus              Agentic workflows · Full-stack apps · DevOps & cloud
 frontend           TypeScript · React · Next.js · Node.js
 backend & hosting  Supabase · Appwrite · Firebase · Azure
-ai                 Anthropic · OpenAI · OpenRouter · n8n
+ai                 Anthropic · OpenAI · Google AI · OpenRouter
 workflow           plan → build → test → ship → maintain
 ```
 
