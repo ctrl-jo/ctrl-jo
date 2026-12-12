@@ -4,15 +4,16 @@
 $ whoami
 AI-driven full-stack developer building web apps, cloud systems and agents.
 
-focus     Agentic workflows · Full-stack apps · Azure & cloud
-stack     TypeScript · React · Next.js · Node.js · Azure
-ai        Anthropic · OpenAI · OpenRouter · n8n
-workflow  plan → build → test → ship
+focus              Agentic workflows · Full-stack apps · Devops & cloud
+frontend           TypeScript · React · Next.js · Node.js
+backend & hosting  Supabase · Appwrite · Firebase · Azure
+ai                 Anthropic · OpenAI · OpenRouter · n8n
+workflow           plan → build → test → ship → maintain
 ```
 
 <!--
 Add back inside the code block above, after the workflow line, once the portfolio is live:
-site      [MY PORTFOLIO URL]
+site               [MY PORTFOLIO URL]
 -->
 
 ---
