@@ -1,4 +1,4 @@
-# Joseph D. Mercado
+# Joseph Mercado
 
 ```
 $ whoami
