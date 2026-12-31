@@ -9,12 +9,8 @@ frontend           TypeScript · React · Next.js · Node.js
 backend & hosting  Supabase · Appwrite · Firebase · Azure
 ai                 Anthropic · OpenAI · Google AI · OpenRouter
 workflow           plan → build → test → ship → maintain
+site               jdmercado.pages.dev
 ```
-
-<!--
-Add back inside the code block above, after the workflow line, once the portfolio is live:
-site               [MY PORTFOLIO URL]
--->
 
 ---
 
