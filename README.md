@@ -1,4 +1,4 @@
-# Joseph D. Mercado | Open for work
+# Joseph D. Mercado | Open for work >_
 
 ```
 $ whoami
